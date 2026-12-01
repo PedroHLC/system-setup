@@ -37,11 +37,39 @@
   home.sessionVariables.LANG = "en_GB.UTF-8";
   home.sessionVariables.LC_ALL = "en_IE.UTF-8";
 
+  # For the Amp GUI to find amp-cli
+  home.file.amp-bin = {
+    target = ".amp/bin/amp";
+    source =
+      lib.getExe (pkgs.callPackage ../../packages/scripts {
+        scriptName = "direnv-amp";
+        sourceName = "direnv-exec";
+        substitutions = {
+          "\${HARDCODED_EXECUTABLE:-}" = "${pkgs.amp-cli}/bin/amp";
+          "#extra-env" = "export BASH_ENV=\"$HOME/.amp/direnv-load.sh\"";
+          "either_exec " = "source ";
+        };
+      });
+  };
+
+  home.file.amp-direnv = {
+    target = ".amp/direnv-load.sh";
+    source = pkgs.writeShellScript "direnv-load.sh" ''
+      unset BASH_ENV
+      if [ -z "''${__AMP_DIRENV_LOADING:-}" ] && command -v direnv >/dev/null 2>&1; then
+        export __AMP_DIRENV_LOADING=1
+        eval "''$(DIRENV_LOG_FORMAT= direnv export bash 2>/dev/null)"
+        unset __AMP_DIRENV_LOADING
+      fi
+    '';
+  };
+
   # Unecessary
   programs.command-not-found.enable = false;
 
   # More packages
   home.packages = with pkgs; [
+    amp-cli
     aria2
     borg-sans-mono
     claude-monitor
@@ -120,8 +148,7 @@
           scriptName = "direnv-paseo";
           sourceName = "direnv-exec";
           substitutions = {
-            "$(which program)" = "${pkgs.paseo}/bin/paseo";
-            "$(which direnv)" = "${config.programs.direnv.package}/bin/direnv";
+            "\${HARDCODED_EXECUTABLE:-}" = "${pkgs.paseo}/bin/paseo";
           };
         }))
         "daemon"

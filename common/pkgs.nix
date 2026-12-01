@@ -1,6 +1,7 @@
 { system, flakes, extraConfig ? { }, extraOverlays ? [ ] }:
 let
   unfree = [
+    "amp-cli"
     "castlabs-electron"
     "claude-code"
     "devilutionx"

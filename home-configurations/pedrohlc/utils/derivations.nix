@@ -105,8 +105,7 @@ rec {
     scriptName = "direnv-claude";
     sourceName = "direnv-exec";
     substitutions = {
-      "$(which program)" = "${config.programs.claude-code.package}/bin/claude";
-      "$(which direnv)" = "${config.programs.direnv.package}/bin/direnv";
+      "\${HARDCODED_EXECUTABLE:-}" = "${config.programs.claude-code.package}/bin/claude";
     };
   };
 
