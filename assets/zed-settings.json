@@ -24,10 +24,12 @@
           "workspace-write"
         ],
         "model": [
-          "gpt-6.1-terra"
+          "gpt-6.1-terra",
+          "gpt-6.2-sol"
         ]
       },
       "default_config_options": {
+        "fast-mode": false,
         "reasoning_effort": "medium",
         "mode": "agent-full-access",
         "model": "gpt-6.2-sol"

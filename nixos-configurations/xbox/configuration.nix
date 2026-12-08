@@ -58,10 +58,6 @@
     paseo
   ];
 
-  environment.persistence."/var/persistent".users.pedrohlc.directories = [
-    { directory = ".local/share/ai-memory"; mode = "0700"; }
-  ];
-
   services.punktfunk.client.enable = true;
 
   # This value determines the NixOS release from which the default
