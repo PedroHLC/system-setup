@@ -156,11 +156,15 @@
         pkg = pkgs.callPackage ../packages/scripts {
           scriptName = "pinentry";
           substitutions = {
-            "@PINENTRY@" = "${pkgs.pinentry-gnome3}";
+            "@PINENTRY_TUI@" = "${pkgs.pinentry-gnome3}/bin/pinentry-curses";
+            "@PINENTRY_GUI@" = "${pkgs.pinentry-gnome3}/bin/pinentry-gnome3";
           };
         };
       in
-      lib.mkForce pkg;
+      lib.mkForce (pkg.overrideAttrs (old: {
+        # The NixOS GnuPG module uses this to register the GCR D-Bus prompter.
+        passthru = (old.passthru or { }) // { inherit (pkgs.pinentry-gnome3) flavors; };
+      }));
   };
   programs.tmux = {
     enable = true;

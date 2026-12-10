@@ -8,6 +8,7 @@ with utils; {
     flakes.stylix.homeModules.stylix
     (import ./alacritty.nix utils)
     (import ./fish.nix utils)
+    (import ./gnupg.nix utils)
     (import ./kvm.nix utils)
     (import ./mpv.nix utils)
     (import ./ssh.nix utils)

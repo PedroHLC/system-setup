@@ -2,7 +2,7 @@
 set -eu
 
 if [ "${PINENTRY_USER_DATA:-}" = "tui" ]; then
-  exec "@PINENTRY@/bin/pinentry-curses" "$@"
+  exec "@PINENTRY_TUI@" "$@"
 else
-  exec "@PINENTRY@/bin/pinentry" "$@"
+  exec "@PINENTRY_GUI@" "$@"
 fi
