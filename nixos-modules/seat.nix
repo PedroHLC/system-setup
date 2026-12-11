@@ -51,6 +51,9 @@
     "rd.udev.log_level=3"
     "rd.systemd.show_status=auto"
     "vt.global_cursor_default=0"
+
+    # CachyOS enables this but I have too much ram+swap to care
+    "zswap.enabled=0"
   ];
   boot.kernel.sysctl = {
     "kernel.sysrq" = 1; # Enable ALL SysRq shortcuts
