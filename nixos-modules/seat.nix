@@ -666,6 +666,7 @@
         ".local/share/duckstation" # todo: backup saves somehow
         ".local/share/flatpak"
         ".local/share/Kingsoft"
+        ".local/share/Larian Studios"
         ".local/share/Trash"
         ".local/share/umu"
         ".local/share/yuzu" # todo: backup saves somehow
