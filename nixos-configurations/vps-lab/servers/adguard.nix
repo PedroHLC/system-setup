@@ -149,7 +149,6 @@
             arp = true;
             rdns = true;
             dhcp = true;
-            hosts = true;
           };
           persistent = map normalizeClient (knownClients.goodGuys ++ badGuys);
         };
@@ -164,7 +163,7 @@
         };
         # For bumping, read the "Configuration changes" sections of
         # https://github.com/AdguardTeam/AdGuardHome/blob/master/CHANGELOG.md
-        schema_version = 34;
+        schema_version = 35;
       };
   };
 
