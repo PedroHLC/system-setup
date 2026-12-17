@@ -116,11 +116,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1797505996,
-        "narHash": "sha256-I3tHIiEozGNDSThToXER7aeU2Lmia6iZO88DVavJY5w=",
+        "lastModified": 1797521523,
+        "narHash": "sha256-pj/jIBoEg/phSJ/4GZpKjJKWTGVq4QNjlBM0vR4fJ2o=",
         "owner": "chaotic-cx",
         "repo": "nyx",
-        "rev": "a49a928d9c86e865610b3add11684cf7033eb6f1",
+        "rev": "48d3d73004276a8eaf66803190eb0d3cb5402b6d",
         "type": "github"
       },
       "original": {
@@ -314,11 +314,11 @@
       "flake": false,
       "locked": {
         "dir": "pkgs/by-name/cl/claude-code",
-        "lastModified": 1797021118,
-        "narHash": "sha256-Y5z6e2f0M1iKwjsB5x/2Wj45zNPI8hkDJk4ZDIXU00Y=",
+        "lastModified": 1797539020,
+        "narHash": "sha256-7EXQxL7JwhQe7ipY8hTnJK2ThXRyDWOkEHZhwE5Zhpw=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "d40feafe3caf478899a692b2f6f241158c2e2658",
+        "rev": "5aad822ceebb7d09d7609f2f071538b621475d49",
         "type": "github"
       },
       "original": {
