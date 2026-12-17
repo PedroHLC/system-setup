@@ -694,6 +694,9 @@
     };
   };
 
+  # Make sure to use punktfunk cached client, too heavy to build it when nixpkgs drift, server only builds in gaming station and that is strong enough.
+  services.punktfunk.client.package = flakes.punktfunk.packages.${pkgs.stdenv.hostPlatform.system}.punktfunk-client;
+
   # Shadow can't be added to persistent
   users.users."root".hashedPasswordFile = "/var/persistent/secrets/shadow/root";
   users.users."pedrohlc".hashedPasswordFile = "/var/persistent/secrets/shadow/pedrohlc";
