@@ -37,5 +37,7 @@
       enable = true;
       domain = web.niks3.addr;
     };
+
+    priority = 49;
   };
 }
