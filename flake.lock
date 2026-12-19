@@ -343,11 +343,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "github"
       },
       "original": {
@@ -423,11 +423,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1796812459,
-        "narHash": "sha256-4RlSU/gB47kRM6q+q9A5Pbt9fj8A7cMvJvIHillPHOI=",
-        "ref": "nix-stable",
-        "rev": "1e6fdab64d1d25b85ba917602ef59da1239a1314",
-        "revCount": 15643,
+        "lastModified": 1797645937,
+        "narHash": "sha256-36JYzwzWDt2s8KmL+UWrQXyUejANoE5L7PoT7Jv2odU=",
+        "ref": "nix-canary",
+        "rev": "27eaf9a604d71ad449cc62232289b0281262c759",
+        "revCount": 16886,
         "type": "git",
         "url": "https://git.unom.io/unom/punktfunk"
       },
