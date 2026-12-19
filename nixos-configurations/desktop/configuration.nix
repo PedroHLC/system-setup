@@ -121,6 +121,11 @@
     group = "root";
   };
 
+  # This machine has some power-grid issue that sometimes turn on the PC without powering the second M.2 slot,
+  # in this case it's better to shut it down.
+  services.emergencyShutdown.enable = true;
+  specialisation.safe.configuration.services.emergencyShutdown.enable = lib.mkForce false;
+
   # This value determines the NixOS release from which the default
   # settings for stateful data, like file locations and database versions
   # on your system were taken. It‘s perfectly fine and recommended to leave

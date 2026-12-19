@@ -10,6 +10,7 @@ mkNixOS {
     ../../nixos-modules/amdcpu.nix
     ../../nixos-modules/airplay-speaker.nix
     ../../nixos-modules/ctrl-near-space-key.nix
+    ../../nixos-modules/emergency-shutdown.nix
     ../../nixos-modules/focusrite-hifi.nix
     ../../nixos-modules/journal-upload.nix
     ../../nixos-modules/jovian.nix
