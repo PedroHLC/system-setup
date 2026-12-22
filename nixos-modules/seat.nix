@@ -652,6 +652,7 @@
         ".config/google-chrome"
         ".config/heroic"
         ".config/legendary"
+        ".config/opencode"
         ".config/Postman"
         ".config/Slack"
         ".config/tidal-hifi"
