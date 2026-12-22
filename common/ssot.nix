@@ -54,8 +54,6 @@ rec {
       hostname = "desktop";
       vpn = {
         llamaCppPort = 11435;
-        nextjsOllamaPort = 3000;
-        ollamaPort = 11434;
       };
       lans = {
         home-wired.v4 = homeAddr "26";

@@ -56,17 +56,36 @@
       "proxy": null,
       "proxy_no_verify": null
     },
-    "enabled_in_text_threads": false
   },
   "auto_update": false,
   "agent": {
+    "tool_permissions": {
+      "tools": {
+        "terminal": {
+          "always_allow": [
+            {
+              "pattern": "^nix\\s+fmt(\\s|$)"
+            }
+          ]
+        }
+      }
+    },
+    "sandbox_permissions": {
+      "allow_unsandboxed": true,
+      "allow_all_hosts": true,
+      "write_paths": [
+        "/home/pedrohlc/.cache",
+      ]
+    },
+    "profiles": { },
     "dock": "left",
     "default_profile": "write",
     "play_sound_when_agent_done": "always",
     "default_model": {
+      "effort": "low",
       "enable_thinking": true,
-      "provider": "openrouter",
-      "model": "deepseek/deepseek-v4-pro-0813"
+      "provider": "maya",
+      "model": "nemochonk-nano-95b"
     },
     "button": true,
     "enabled": true,
@@ -74,6 +93,26 @@
   },
   "language_models": {
     "openai_compatible": {
+      "maya": {
+        "api_url": "http://10.100.0.2:11436/v1",
+        "available_models": [
+          {
+            "name": "nemochonk-nano-95b",
+            "display_name": "Mistral 5 Nano M",
+            "max_tokens": 262144,
+            "reasoning_effort": "low",
+            "capabilities": {
+              "tools": true,
+              "images": true,
+              "parallel_tool_calls": true,
+              "prompt_cache_key": true,
+              "chat_completions": false,
+              "interleaved_reasoning": false,
+              "max_tokens_parameter": false
+            }
+          }
+        ]
+      },
       "llamacpp": {
         "api_url": "http://10.100.0.2:11435/v1",
         "available_models": [
@@ -196,7 +235,4 @@
     "dock": "right",
     "button": false
   },
-  "notification_panel": {
-    "button": false
-  }
 }
