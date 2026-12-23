@@ -2,6 +2,7 @@
   programs.opencode = {
     enable = true;
     mutableSettings = true;
+    context = ../../assets/AGENTS.md;
     settings = {
       providers = {
         maya = {

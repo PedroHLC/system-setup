@@ -83,6 +83,11 @@ in
         target = "zed/settings.json";
         source = ../../assets/zed-settings.json;
       };
+      zed-agents = {
+        enable = hasLinuxSeat;
+        target = "zed/AGENTS.md";
+        source = ../../assets/AGENTS.md;
+      };
     };
     # Other data files
     dataFile = {

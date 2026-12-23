@@ -93,4 +93,19 @@ final: prev: {
         [ "--add-flags '--no-sandbox' --add-flags" ]
         oa.postFixup;
   });
+
+  # Always ahaead for testing.
+  osdlyrics =
+    if prev.osdlyrics.version == "0.6.1" then
+      prev.osdlyrics.overrideAttrs (_oa: rec {
+        version = "0.6.2";
+        src = final.fetchFromGitHub {
+          owner = "osdlyrics";
+          repo = "osdlyrics";
+          tag = version;
+          hash = "sha256-3t6CrjFe0Z5PU9+oaiUjpsJomlnL7kRWOaJgoBVD6wk=";
+        };
+      })
+    else
+      prev.osdlyrics;
 }
