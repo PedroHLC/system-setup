@@ -111,7 +111,7 @@ in
         };
         "github-runner.garudalinux.org" = {
           IdentityFile = identityFile;
-          HostName = "157.180.57.51";
+          HostName = "65.108.193.164";
           Port = 230;
         };
         "aur.archlinux.org-chaotic" = {

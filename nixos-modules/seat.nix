@@ -179,7 +179,6 @@
     libinput
     libinput-gestures
     libnotify
-    kdePackages.kwalletmanager
     libva-utils
     lm_sensors
     lxqt.lxqt-sudo
@@ -270,7 +269,7 @@
   services.tumbler.enable = true;
   services.dbus = {
     enable = true;
-    packages = with pkgs; [ osdlyrics kdePackages.kwallet ];
+    packages = with pkgs; [ osdlyrics ];
   };
 
   # STUPID ZOOM IS STUPID
@@ -443,6 +442,7 @@
     ark
     aurorae
     baloo-widgets
+    discover
     dolphin
     dolphin-plugins
     elisa
@@ -457,9 +457,11 @@
     okular
     plasma-browser-integration
     plasma-keyboard
+    qtsensors
     qtvirtualkeyboard
     spectacle
     #plasma-workspace-wallpapers
+    #qrca
     #qtbase
     #qttools
   ];
@@ -474,7 +476,11 @@
     cosmic-store
     cosmic-term
   ];
+
+  # Let's have one and only one secret provider
+  services.oo7.enable = true;
   services.gnome.gnome-keyring.enable = false;
+
 
   # Have my portal settings created through users' files
   systemd.user.services.xdg-desktop-portal-wlr.serviceConfig.ExecStart = lib.mkForce [
@@ -579,6 +585,7 @@
         ".config/github-copilot"
         { directory = ".config/Keybase"; mode = "0700"; }
         { directory = ".config/keybase"; mode = "0700"; }
+        { directory = ".config/keyrings"; mode = "0700"; }
         ".config/lan-mouse"
         ".config/nvim"
         { directory = ".config/kdeconnect"; mode = "0700"; }
